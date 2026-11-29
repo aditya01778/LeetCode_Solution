@@ -338,4 +338,12 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aditya01778/LeetCode_Solution/tree/master/3411-maximum-subarray-with-equal-products) |
+## Union-Find
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/aditya01778/LeetCode_Solution/tree/master/2076-process-restricted-friend-requests) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/aditya01778/LeetCode_Solution/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
