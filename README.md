@@ -36,6 +36,7 @@
 | [0704-binary-search](https://github.com/aditya01778/LeetCode_Solution/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/aditya01778/LeetCode_Solution/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/0912-sort-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 | [1352-product-of-the-last-k-numbers](https://github.com/aditya01778/LeetCode_Solution/tree/master/1352-product-of-the-last-k-numbers) |
 | [1470-shuffle-the-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/1480-running-sum-of-1d-array) |
@@ -68,6 +69,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/aditya01778/LeetCode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0424-longest-repeating-character-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/aditya01778/LeetCode_Solution/tree/master/0560-subarray-sum-equals-k) |
+| [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aditya01778/LeetCode_Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Divide and Conquer
 |  |
@@ -126,6 +128,7 @@
 | [0242-valid-anagram](https://github.com/aditya01778/LeetCode_Solution/tree/master/0242-valid-anagram) |
 | [0424-longest-repeating-character-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/aditya01778/LeetCode_Solution/tree/master/0443-string-compression) |
+| [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya01778/LeetCode_Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aditya01778/LeetCode_Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Math
@@ -200,6 +203,7 @@
 | [0268-missing-number](https://github.com/aditya01778/LeetCode_Solution/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/aditya01778/LeetCode_Solution/tree/master/0349-intersection-of-two-arrays) |
 | [0912-sort-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/0912-sort-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Trie
 |  |
@@ -344,6 +348,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2076-process-restricted-friend-requests](https://github.com/aditya01778/LeetCode_Solution/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
@@ -369,4 +374,12 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aditya01778/LeetCode_Solution/tree/master/1201-ugly-number-iii) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
