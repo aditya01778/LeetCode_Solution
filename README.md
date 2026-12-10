@@ -46,6 +46,7 @@
 | [1929-concatenation-of-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/aditya01778/LeetCode_Solution/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/aditya01778/LeetCode_Solution/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/aditya01778/LeetCode_Solution/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/aditya01778/LeetCode_Solution/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -71,6 +72,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0560-subarray-sum-equals-k](https://github.com/aditya01778/LeetCode_Solution/tree/master/0560-subarray-sum-equals-k) |
 | [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
+| [2295-replace-elements-in-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aditya01778/LeetCode_Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 ## Divide and Conquer
 |  |
@@ -118,6 +120,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/aditya01778/LeetCode_Solution/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/1929-concatenation-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya01778/LeetCode_Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/aditya01778/LeetCode_Solution/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aditya01778/LeetCode_Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
