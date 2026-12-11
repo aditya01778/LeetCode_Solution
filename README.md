@@ -107,6 +107,7 @@
 | [0443-string-compression](https://github.com/aditya01778/LeetCode_Solution/tree/master/0443-string-compression) |
 | [0876-middle-of-the-linked-list](https://github.com/aditya01778/LeetCode_Solution/tree/master/0876-middle-of-the-linked-list) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aditya01778/LeetCode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Matrix
 |  |
 | ------- |
@@ -141,6 +142,7 @@
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aditya01778/LeetCode_Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aditya01778/LeetCode_Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aditya01778/LeetCode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
