@@ -47,6 +47,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/aditya01778/LeetCode_Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/aditya01778/LeetCode_Solution/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/aditya01778/LeetCode_Solution/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/aditya01778/LeetCode_Solution/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -263,6 +264,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/aditya01778/LeetCode_Solution/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/aditya01778/LeetCode_Solution/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/aditya01778/LeetCode_Solution/tree/master/0503-next-greater-element-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/aditya01778/LeetCode_Solution/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aditya01778/LeetCode_Solution/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aditya01778/LeetCode_Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -271,6 +273,7 @@
 | [0042-trapping-rain-water](https://github.com/aditya01778/LeetCode_Solution/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aditya01778/LeetCode_Solution/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/aditya01778/LeetCode_Solution/tree/master/0503-next-greater-element-ii) |
+| [2104-sum-of-subarray-ranges](https://github.com/aditya01778/LeetCode_Solution/tree/master/2104-sum-of-subarray-ranges) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/aditya01778/LeetCode_Solution/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Prefix Sum
 |  |
