@@ -80,6 +80,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2295-replace-elements-in-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2295-replace-elements-in-an-array) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aditya01778/LeetCode_Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya01778/LeetCode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -155,6 +156,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aditya01778/LeetCode_Solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aditya01778/LeetCode_Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/aditya01778/LeetCode_Solution/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya01778/LeetCode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/aditya01778/LeetCode_Solution/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aditya01778/LeetCode_Solution/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/3983-subsequence-after-one-replacement) |
@@ -233,6 +235,7 @@
 | [0912-sort-an-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/0912-sort-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/aditya01778/LeetCode_Solution/tree/master/1202-smallest-string-with-swaps) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/aditya01778/LeetCode_Solution/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya01778/LeetCode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
@@ -308,6 +311,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/aditya01778/LeetCode_Solution/tree/master/0169-majority-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya01778/LeetCode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -362,6 +366,7 @@
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aditya01778/LeetCode_Solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aditya01778/LeetCode_Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aditya01778/LeetCode_Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/aditya01778/LeetCode_Solution/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/aditya01778/LeetCode_Solution/tree/master/3946-maximum-number-of-items-from-sale-i) |
